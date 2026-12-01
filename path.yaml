@@ -14,7 +14,7 @@ metadata:
     own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -58,7 +58,7 @@ spec:
         - "What Is A Container?"
         - "What Is Docker?"
         - "Install Docker Engine And Run A First Container"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS136
           repository: "https://github.com/astrona-io/ATS136"
@@ -74,7 +74,7 @@ spec:
         - "Registries, Image Names, Tags And Digests"
         - "Image Layers"
         - "Remove Images And Reclaim Space"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS137
           repository: "https://github.com/astrona-io/ATS137"
@@ -90,7 +90,7 @@ spec:
         - "Look Inside A Running Container"
         - "Publish Container Ports"
         - "Configure A Container At Start"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS138
           repository: "https://github.com/astrona-io/ATS138"
@@ -104,7 +104,7 @@ spec:
       learningOutcomes:
         - "Keep Data In Named Volumes"
         - "Share Host Files With Bind Mounts"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS139
           repository: "https://github.com/astrona-io/ATS139"
@@ -120,7 +120,7 @@ spec:
         - "Tag, Push And Pull Images"
         - "Use The Build Cache And .dockerignore"
         - "Make Images Smaller With Multi-Stage Builds"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS140
           repository: "https://github.com/astrona-io/ATS140"
@@ -136,7 +136,7 @@ spec:
         - "The Compose File"
         - "Run An App With Docker Compose"
         - "Good Habits For Images And Hosts"
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS141
           repository: "https://github.com/astrona-io/ATS141"

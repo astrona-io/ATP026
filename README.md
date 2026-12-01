@@ -14,12 +14,12 @@ weights are Astrona's own and `examPreparation` is off.
 
 | Stage | Domain | Weight | Content | Status |
 | --- | --- | --- | --- | --- |
-| STG001 | Container Basics | 10 % | [ATS136](https://github.com/astrona-io/ATS136) | Draft, every environment passes `astrona test` |
-| STG002 | Images and Registries | 15 % | [ATS137](https://github.com/astrona-io/ATS137) | Draft, `astrona test` CI run in progress on PR #1 |
-| STG003 | Running Containers | 20 % | [ATS138](https://github.com/astrona-io/ATS138) | Draft, every environment passes `astrona test` |
-| STG004 | Keeping Data | 10 % | [ATS139](https://github.com/astrona-io/ATS139) | Draft, every environment passes `astrona test` |
-| STG005 | Building Images | 25 % | [ATS140](https://github.com/astrona-io/ATS140) | Draft, `astrona test` CI run in progress on PR #1 |
-| STG006 | Multi-Container Apps | 20 % | [ATS141](https://github.com/astrona-io/ATS141) | Draft, `astrona test` CI run in progress on PR #1 |
+| STG001 | Container Basics | 10 % | [ATS136](https://github.com/astrona-io/ATS136) | Alpha, every environment passes `astrona test` |
+| STG002 | Images and Registries | 15 % | [ATS137](https://github.com/astrona-io/ATS137) | Alpha, `astrona test` CI run in progress on PR #1 |
+| STG003 | Running Containers | 20 % | [ATS138](https://github.com/astrona-io/ATS138) | Alpha, every environment passes `astrona test` |
+| STG004 | Keeping Data | 10 % | [ATS139](https://github.com/astrona-io/ATS139) | Alpha, every environment passes `astrona test` |
+| STG005 | Building Images | 25 % | [ATS140](https://github.com/astrona-io/ATS140) | Alpha, `astrona test` CI run in progress on PR #1 |
+| STG006 | Multi-Container Apps | 20 % | [ATS141](https://github.com/astrona-io/ATS141) | Alpha, `astrona test` CI run in progress on PR #1 |
 
 Versions: Docker Engine 29.10.1 (docker-ce from the Docker apt repository),
 containerd.io 2.4.2, Buildx 0.39.1 and Compose 5.8.1 on Ubuntu 24.04, with
