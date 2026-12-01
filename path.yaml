@@ -1,0 +1,144 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP026
+  slug: docker-fundamentals
+  title: "Docker Fundamentals"
+  description: >-
+    The Docker Fundamentals track: one course per domain — what a container
+    is and how to install Docker Engine, images and registries, running and
+    inspecting containers, keeping data with volumes and bind mounts,
+    building and pushing your own images, and running multi-container apps
+    with networks and Docker Compose — with readings, ungraded playgrounds
+    and graded hands-on labs in an Ubuntu virtual machine that runs on your
+    own computer with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Docker"
+    - "Containers"
+    - "Developer Tools"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Beginners who have never used containers and can open a terminal, change directory and edit a text file."
+  difficulty: "Beginner"
+
+  # Docker Fundamentals is an Astrona course, not a certification exam. The
+  # domains and their weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "Open a terminal, move between folders with cd and ls, edit a text file and use sudo."
+    - "A computer that can run the Astrona CLI with QEMU, for the playgrounds and labs. Docker on your own computer is not needed."
+
+  learningOutcomes:
+    - "Explain what a container is, how it differs from a virtual machine, and what each part of Docker does; install Docker Engine on Ubuntu and run a first container."
+    - "List, pull, tag and remove images, tell a tag from a digest, read image layers, and reclaim disk space."
+    - "Run containers in the foreground and background, read their logs, run commands in them, publish ports, and set environment variables, commands and resource limits."
+    - "Keep data with named volumes and bind mounts, and mount data read-only."
+    - "Write a Dockerfile, build and tag an image, push it to a registry and pull it back, use the build cache and .dockerignore, and shrink images with multi-stage builds."
+    - "Connect containers on a user-defined network, describe an app in a Compose file, run it with docker compose, and apply good habits for safe, small images."
+
+  # One stage per domain. Weights follow the path's own domain plan and add
+  # up to 100. Each stage's learningOutcomes are the module titles of its
+  # repository; the repository manifest lists one module per entry.
+  stages:
+    - id: "ATP026-STG001"
+      title: "Container Basics"
+      description: "What a container is and how it differs from a virtual machine, the parts of Docker (CLI, Engine, containerd, Desktop, Hub), and installing Docker Engine on Ubuntu with a first container."
+      weight: 10
+      learningOutcomes:
+        - "What Is A Container?"
+        - "What Is Docker?"
+        - "Install Docker Engine And Run A First Container"
+      maturity: draft
+      content:
+        - ref: ATS136
+          repository: "https://github.com/astrona-io/ATS136"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP026-STG002"
+      title: "Images and Registries"
+      description: "Listing images, registries and image names, tags and digests, pulling and searching, image layers with history and inspect, and removing and pruning images."
+      weight: 15
+      learningOutcomes:
+        - "List Local Images"
+        - "Registries, Image Names, Tags And Digests"
+        - "Image Layers"
+        - "Remove Images And Reclaim Space"
+      maturity: draft
+      content:
+        - ref: ATS137
+          repository: "https://github.com/astrona-io/ATS137"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP026-STG003"
+      title: "Running Containers"
+      description: "The container lifecycle, logs, exec, inspect and stats, publishing ports, and environment variables, commands, entrypoints and resource limits."
+      weight: 20
+      learningOutcomes:
+        - "The Life Of A Container"
+        - "Look Inside A Running Container"
+        - "Publish Container Ports"
+        - "Configure A Container At Start"
+      maturity: draft
+      content:
+        - ref: ATS138
+          repository: "https://github.com/astrona-io/ATS138"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP026-STG004"
+      title: "Keeping Data"
+      description: "Named volumes, bind mounts and read-only mounts, and when to use each."
+      weight: 10
+      learningOutcomes:
+        - "Keep Data In Named Volumes"
+        - "Share Host Files With Bind Mounts"
+      maturity: draft
+      content:
+        - ref: ATS139
+          repository: "https://github.com/astrona-io/ATS139"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP026-STG005"
+      title: "Building Images"
+      description: "Dockerfile basics, building, tagging and pushing to a registry, the build cache and .dockerignore, and multi-stage builds."
+      weight: 25
+      learningOutcomes:
+        - "Write A Dockerfile"
+        - "Tag, Push And Pull Images"
+        - "Use The Build Cache And .dockerignore"
+        - "Make Images Smaller With Multi-Stage Builds"
+      maturity: draft
+      content:
+        - ref: ATS140
+          repository: "https://github.com/astrona-io/ATS140"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP026-STG006"
+      title: "Multi-Container Apps"
+      description: "User-defined networks and DNS by name, the Compose file, running apps with docker compose and env files, and good habits for safe images."
+      weight: 20
+      learningOutcomes:
+        - "Networks And Name Resolution"
+        - "The Compose File"
+        - "Run An App With Docker Compose"
+        - "Good Habits For Images And Hosts"
+      maturity: draft
+      content:
+        - ref: ATS141
+          repository: "https://github.com/astrona-io/ATS141"
+          path: "."
+          version: "0.1.0"
